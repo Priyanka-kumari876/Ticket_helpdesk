@@ -1,0 +1,257 @@
+.panel {
+  width: 320px;
+  border-left: 1px solid var(--neutral-200);
+  padding: 1.5rem;
+  background: var(--neutral-50);
+  overflow-y: auto;
+  height: 100%;
+}
+
+.section {
+  margin-bottom: 2rem;
+}
+
+.sectionTitle {
+  font-family: 'Work Sans', sans-serif;
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--neutral-900);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.sectionTitle::before {
+  content: '';
+  width: 3px;
+  height: 1rem;
+  background: var(--primary-500);
+  border-radius: 2px;
+}
+
+.field {
+  margin-bottom: 1.25rem;
+}
+
+.field label {
+  display: block;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--neutral-700);
+  margin-bottom: 0.5rem;
+  letter-spacing: 0.025em;
+}
+
+.field select {
+  width: 100%;
+  padding: 0.625rem 0.875rem;
+  background: white;
+  border: 1.5px solid var(--neutral-200);
+  border-radius: var(--radius-md);
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--neutral-900);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.field select:hover {
+  border-color: var(--neutral-300);
+}
+
+.field select:focus {
+  border-color: var(--primary-500);
+  box-shadow: 0 0 0 3px var(--primary-100);
+}
+
+.statusSelect {
+  background-color: white;
+}
+
+.statusSelect option {
+  padding: 0.5rem;
+}
+
+.priorityHigh {
+  color: var(--danger-600);
+  font-weight: 600;
+}
+
+.priorityMedium {
+  color: var(--warning-600);
+  font-weight: 600;
+}
+
+.priorityLow {
+  color: var(--success-600);
+  font-weight: 600;
+}
+
+.infoCard {
+  background: white;
+  border: 1px solid var(--neutral-200);
+  border-radius: var(--radius-lg);
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+.infoRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.625rem 0;
+  border-bottom: 1px solid var(--neutral-100);
+}
+
+.infoRow:last-child {
+  border-bottom: none;
+}
+
+.infoLabel {
+  font-size: 0.8125rem;
+  color: var(--neutral-600);
+  font-weight: 500;
+}
+
+.infoValue {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--neutral-900);
+}
+
+.assigneeSection {
+  margin-top: 1.5rem;
+}
+
+.assigneeList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.assigneeItem {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem;
+  background: white;
+  border: 1px solid var(--neutral-200);
+  border-radius: var(--radius-md);
+  transition: all 0.2s ease;
+}
+
+.assigneeItem:hover {
+  border-color: var(--neutral-300);
+  box-shadow: var(--shadow-sm);
+}
+
+.assigneeAvatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--primary-500) 0%, var(--primary-600) 100%);
+  color: white;
+  display: grid;
+  place-items: center;
+  font-weight: 600;
+  font-size: 0.75rem;
+  flex-shrink: 0;
+}
+
+.assigneeInfo {
+  flex: 1;
+}
+
+.assigneeName {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--neutral-900);
+  margin-bottom: 0.125rem;
+}
+
+.assigneeRole {
+  font-size: 0.75rem;
+  color: var(--neutral-500);
+}
+
+.addAssigneeBtn {
+  width: 100%;
+  padding: 0.625rem;
+  background: white;
+  color: var(--primary-600);
+  border: 1.5px dashed var(--primary-300);
+  border-radius: var(--radius-md);
+  font-size: 0.875rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  transition: all 0.2s ease;
+}
+
+.addAssigneeBtn:hover {
+  background: var(--primary-50);
+  border-color: var(--primary-500);
+  border-style: solid;
+}
+
+.addAssigneeBtn::before {
+  content: '+';
+  font-size: 1.125rem;
+  font-weight: 700;
+}
+
+.activitySection {
+  margin-top: 2rem;
+}
+
+.activityItem {
+  display: flex;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--neutral-100);
+}
+
+.activityItem:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.activityIcon {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--primary-100);
+  color: var(--primary-600);
+  display: grid;
+  place-items: center;
+  font-size: 0.75rem;
+  flex-shrink: 0;
+}
+
+.activityContent {
+  flex: 1;
+}
+
+.activityText {
+  font-size: 0.8125rem;
+  color: var(--neutral-700);
+  margin-bottom: 0.25rem;
+}
+
+.activityTime {
+  font-size: 0.75rem;
+  color: var(--neutral-500);
+}
+
+.divider {
+  height: 1px;
+  background: var(--neutral-200);
+  margin: 1.5rem 0;
+}
